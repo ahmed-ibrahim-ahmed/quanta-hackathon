@@ -1,0 +1,13 @@
+name = "vizzo"
+compatibility_date = "2026-03-11"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "build/client"
+# Pages-specific config — the main_module is managed by Cloudflare Pages
+# and does NOT need to be set here for CF Pages deployments.
+# This file is primarily used by `cloudflareDevProxy()` for local development.
+
+# Declare your Cloudflare Pages environment variables here for local dev.
+# Copy to .dev.vars and fill in real values (never commit .dev.vars).
+# [vars]
+# VITE_SUPABASE_URL = ""
+# VITE_SUPABASE_ANON_KEY = ""

@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "npm-typecheck",
+      "type": "shell",
+      "command": "npm run typecheck",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "npm-build",
+      "type": "shell",
+      "command": "npm run build",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "git-push-changes",
+      "type": "shell",
+      "command": "rm -rf .git && git init && git checkout -b main && git add -A && git commit -m \"Initial commit: Isolated staging environment with Cloudinary mocking for Hackathon S2\" && git remote add origin https://github.com/ahmed-ibrahim-ahmed/quanta-hackathon && git push -u origin main -f && echo \"PUSHED SUCCESSFULLY\"",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}

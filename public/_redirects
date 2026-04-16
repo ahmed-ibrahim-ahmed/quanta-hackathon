@@ -1,0 +1,5 @@
+# SSR mode: routing is handled entirely by the Cloudflare Pages Function in
+# functions/[[path]].ts — the server-side renderer responds to every HTML
+# request, so a static "/* → index.html" SPA fallback is not needed and would
+# conflict with the SSR function (Cloudflare Pages processes _redirects rules
+# before Functions). There is no index.html in the SSR build output.

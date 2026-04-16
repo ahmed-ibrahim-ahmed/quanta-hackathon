@@ -1,0 +1,130 @@
+.explore-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.stat-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.stat-label {
+    font-size: 11px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.city-section {
+    margin-top: 20px;
+}
+
+.city-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.city-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.city-name {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.city-count {
+    background: var(--primary-10);
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.city-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+}
+
+.city-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.mini-card {
+    min-width: 160px;
+    max-width: 160px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s;
+}
+
+.mini-card:hover {
+    transform: translateY(-2px);
+}
+
+.mini-card img {
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    background: var(--background-secondary);
+}
+
+.mini-body {
+    padding: 10px;
+}
+
+.mini-model {
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mini-specs {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.mini-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.mini-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4px;
+}
+
+.mini-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+}

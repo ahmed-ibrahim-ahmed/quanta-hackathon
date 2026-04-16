@@ -1,0 +1,21 @@
+{
+  "name": "Vizzo - سوق الهواتف الذكية في السودان",
+  "short_name": "Vizzo",
+  "description": "منصة Vizzo لبيع وشراء الهواتف الذكية الجديدة والمستعملة في السودان.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#0B1D3A",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
